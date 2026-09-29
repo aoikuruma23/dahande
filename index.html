@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>だはんで ｜ 中小企業・町工場の「面倒な手作業」を、AIで軽くします</title>
+<meta name="description" content="東京都大田区の個人事業「だはんで」。見積り・日報・発注・シフトなど、現場に残る手作業をAIで軽くし、ご自身で使えるようになるところまで伴走します。無料相談60分。">
+<meta property="og:title" content="だはんで ｜ その手作業、AIに渡しませんか。">
+<meta property="og:description" content="中小企業・町工場の「面倒な手作業」を、AIで軽くします。東京都大田区。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --navy: #14213d;
+    --navy-2: #1d2d52;
+    --amber: #f2a541;
+    --ink: #1f2430;
+    --muted: #5b6272;
+    --line: #e3e6ec;
+    --bg: #ffffff;
+    --bg-soft: #f5f6f9;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    font-family: "Noto Sans JP", system-ui, sans-serif;
+    color: var(--ink);
+    background: var(--bg);
+    line-height: 1.85;
+    font-size: 16px;
+  }
+  .wrap { max-width: 880px; margin: 0 auto; padding: 0 20px; }
+
+  header.hero {
+    background: var(--navy);
+    color: #fff;
+    padding: 72px 0 64px;
+  }
+  .brand { font-size: 15px; letter-spacing: .2em; opacity: .8; margin: 0 0 20px; }
+  .hero h1 { font-size: clamp(26px, 5vw, 40px); line-height: 1.45; margin: 0 0 20px; font-weight: 700; }
+  .hero h1 em { font-style: normal; color: var(--amber); }
+  .hero p.lead { font-size: 17px; margin: 0 0 32px; opacity: .92; }
+  .btn {
+    display: inline-block;
+    background: var(--amber);
+    color: var(--navy);
+    font-weight: 700;
+    text-decoration: none;
+    padding: 14px 28px;
+    border-radius: 6px;
+  }
+  .btn:hover { filter: brightness(1.05); }
+  .hero .who { margin-top: 28px; font-size: 14px; opacity: .75; }
+
+  section { padding: 64px 0; border-bottom: 1px solid var(--line); }
+  section.soft { background: var(--bg-soft); }
+  h2 { font-size: 24px; margin: 0 0 24px; padding-left: 14px; border-left: 5px solid var(--amber); line-height: 1.4; }
+  h3 { font-size: 17px; margin: 32px 0 12px; color: var(--navy-2); }
+  p { margin: 0 0 16px; }
+  .note { color: var(--muted); font-size: 14px; }
+  .key { background: #fff; border: 1px solid var(--line); border-radius: 8px; padding: 18px 20px; margin: 20px 0 0; }
+  .soft .key { background: #fff; }
+
+  .table-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+  table { width: 100%; border-collapse: collapse; font-size: 15px; min-width: 520px; background: #fff; }
+  th, td { border: 1px solid var(--line); padding: 10px 12px; text-align: left; vertical-align: top; }
+  thead th { background: var(--navy); color: #fff; font-weight: 500; }
+  tbody th { background: var(--bg-soft); white-space: nowrap; font-weight: 500; }
+  td.after { color: var(--navy-2); font-weight: 500; }
+  @media (max-width: 600px) {
+    table { min-width: 0; }
+    thead { display: none; }
+    table, tbody, tr, th, td { display: block; width: 100%; }
+    tr { border: 1px solid var(--line); border-radius: 8px; margin-bottom: 12px; overflow: hidden; background: #fff; }
+    tbody th, td { border: 0; }
+    tbody th { background: var(--navy); color: #fff; }
+    td::before { display: block; font-size: 12px; color: var(--muted); font-weight: 400; }
+    td:nth-of-type(1)::before { content: "いまのやり方"; }
+    td.after { border-top: 1px dashed var(--line); }
+    td.after::before { content: "変えたあと"; }
+  }
+
+  ol.steps { list-style: none; padding: 0; margin: 0; display: grid; gap: 12px; grid-template-columns: repeat(4, 1fr); counter-reset: s; }
+  ol.steps li { background: #fff; border: 1px solid var(--line); border-radius: 8px; padding: 16px; font-weight: 500; counter-increment: s; }
+  ol.steps li::before { content: counter(s); display: block; color: var(--amber); font-weight: 700; font-size: 20px; }
+  ol.steps li span { display: block; font-weight: 400; font-size: 13px; color: var(--muted); margin-top: 4px; }
+  @media (max-width: 640px) { ol.steps { grid-template-columns: 1fr 1fr; } }
+
+  dl.bio { margin: 0; display: grid; grid-template-columns: 9em 1fr; border-top: 1px solid var(--line); }
+  dl.bio dt, dl.bio dd { margin: 0; padding: 12px 0; border-bottom: 1px solid var(--line); }
+  dl.bio dt { font-weight: 500; color: var(--navy-2); }
+  @media (max-width: 560px) {
+    dl.bio { grid-template-columns: 1fr; }
+    dl.bio dt { border-bottom: 0; padding-bottom: 0; }
+  }
+
+  .cards { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  .card { background: #fff; border: 1px solid var(--line); border-radius: 8px; padding: 18px 20px; }
+  .card h3 { margin: 0 0 8px; }
+  .card p { margin: 0; font-size: 15px; }
+  .card a { color: var(--navy-2); }
+  @media (max-width: 640px) { .cards { grid-template-columns: 1fr; } }
+
+  section.contact { background: var(--navy); color: #fff; border: 0; }
+  section.contact h2 { color: #fff; }
+  section.contact .note { color: rgba(255,255,255,.75); }
+  .contact-list { font-size: 17px; margin: 24px 0; }
+  .contact-list a { color: #fff; }
+
+  footer { background: var(--navy); color: rgba(255,255,255,.6); font-size: 13px; padding: 0 0 32px; }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <p class="brand">だはんで</p>
+    <h1>その手作業、<br><em>AIに渡しませんか。</em></h1>
+    <p class="lead">中小企業・町工場の「面倒な手作業」を、AIで軽くします。<br>
+      新しいシステムを入れる話ではありません。いま使っているものを、使えるようにする話です。</p>
+    <a class="btn" href="#contact">無料相談（60分）を申し込む</a>
+    <p class="who">佐藤 幸弘（さとう ゆきひろ）／ 個人事業（2026年7月 開業）／ 東京都大田区</p>
+  </div>
+</header>
+
+<section>
+  <div class="wrap">
+    <h2>やっていること</h2>
+    <p>現場に残っている手作業を一緒に洗い出し、AIを使った仕組みを作って、現場で一緒に運用・改善します。</p>
+    <p>代わりに作業を引き受けるのではなく、<strong>ご自身で使えるようになるところまで伴走します。</strong></p>
+    <div class="key">
+      AIが数を出し、担当の方は確認して送信するだけ。<strong>決めるのは人です。</strong><br>
+      そうして空いた時間を、本来やるべきことに再配分していただくのが目的です。
+    </div>
+  </div>
+</section>
+
+<section class="soft">
+  <div class="wrap">
+    <h2>どの作業に入るか</h2>
+
+    <h3>製造・町工場で</h3>
+    <div class="table-scroll">
+      <table>
+        <thead><tr><th>作業</th><th>いまのやり方</th><th>変えたあと</th></tr></thead>
+        <tbody>
+          <tr><th>見積り</th><td>図面を見て、経験と相場で出す</td><td class="after">過去の似た案件に、実際いくらかかったかから出す</td></tr>
+          <tr><th>納期の回答</th><td>「だいたい2週間ですかね」と勘で答える</td><td class="after">似た仕事に実際かかった日数を、その場で引く</td></tr>
+          <tr><th>作業日報・工程</th><td>手書きで書き、あとで誰かが打ち直す</td><td class="after">その場で記録し、集計まで通す</td></tr>
+          <tr><th>手書き・FAXの注文</th><td>受けて、システムに打ち直す</td><td class="after">読み取って、人は確認するだけ</td></tr>
+          <tr><th>見積書・請求書</th><td>1件ずつ手で作る</td><td class="after">元データから、まとめて作る</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3>飲食・卸で</h3>
+    <div class="table-scroll">
+      <table>
+        <thead><tr><th>作業</th><th>いまのやり方</th><th>変えたあと</th></tr></thead>
+        <tbody>
+          <tr><th>発注</th><td>あの人の勘</td><td class="after">仕入と受注の実績から数を出す</td></tr>
+          <tr><th>配送ルート</th><td>一度組むと、そのまま走る</td><td class="after">条件を変えても、その場で組み直せる</td></tr>
+          <tr><th>シフト</th><td>頭の中の条件で組む</td><td class="after">条件を入れて出し、人が確認して決める</td></tr>
+          <tr><th>棚卸し</th><td>数えて終わり</td><td class="after">仕入と出荷を照合し、差を出す</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="note" style="margin-top:16px">いずれも「勘でやっていること」を、その会社にすでにある実績データで裏づける形にしています。</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>入り方</h2>
+    <ol class="steps">
+      <li>無料相談<span>60分</span></li>
+      <li>業務診断<span>どこに手作業が残っているか</span></li>
+      <li>小さな改善を1つ<span>まず1つ動かす</span></li>
+      <li>月額顧問<span>運用・改善を続ける</span></li>
+    </ol>
+    <div class="key">
+      ご相談の際は、<strong>仮のデータで作ってお見せします。実データはお預かりしません。</strong><br>
+      まず1つ動くところをご覧いただいてから、続けるかどうかをお決めいただく形にしています。
+    </div>
+  </div>
+</section>
+
+<section class="soft">
+  <div class="wrap">
+    <h2>中に入って、見てきた業種</h2>
+    <dl class="bio">
+      <dt>製造</dt><dd>工業高校 機械科 卒。精密機器（静電プロッターの装置）の製造に従事。図面の話が通じます。</dd>
+      <dt>建設・インフラ</dt><dd>下水・電気・ガスなどの地中埋設、道路工事の現場（3年4ヶ月）。</dd>
+      <dt>宿泊</dt><dd>国際ホテル学科で学びながら、ホテルに勤務。卒業後もホテル勤務。実務あわせて3年1ヶ月。</dd>
+      <dt>訪問営業</dt><dd>外壁塗装の、個人宅への訪問営業（1年9ヶ月）。</dd>
+      <dt>飲食・卸</dt><dd>青果卸売市場の仲卸で5年、業務用野菜の卸で11年（最終は次長）。食のBtoB対面営業を16年。取引先は飲食店・給食・量販が中心でした。</dd>
+    </dl>
+    <p style="margin-top:20px">業種ごとにやり方は違いますが、現場に残る手作業は、同じ形をしています。<br>
+      図面の話も、厨房の話も、市場の話も、その場の言葉でうかがえます。</p>
+    <p class="note">大田区に30年住んでおります。</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>自分で作って、動かしているもの</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>まごのTEC</h3>
+        <p>離れて暮らす親御さん向けのAIチャット相談相手。ご家族へ週1回レポート。月額980円で提供中。企画・開発・LP・決済・配信まで単独で運用しています。<br>
+          <a href="https://aoikuruma23.github.io/magonotec-app/" target="_blank" rel="noopener">サービスのページを見る</a></p>
+      </div>
+      <div class="card">
+        <h3>情報監視</h3>
+        <p>全国の支援機関・公募ページ 8サイト・904項目を毎日自動で見に行き、前日との差分だけを通知。着手から5日で稼働させ、現在も毎日動いています。</p>
+      </div>
+      <div class="card">
+        <h3>議事録要約</h3>
+        <p>会議の録音から、議事録と決定事項を作成。実際の説明会で使いながら改良を重ねています。</p>
+      </div>
+      <div class="card">
+        <h3>セルフコーチング</h3>
+        <p>対話形式で問いを出し、答えを記録して振り返る仕組み。開発中。</p>
+      </div>
+    </div>
+    <p class="note" style="margin-top:20px">AI開発は独学で習得しました。制作・運用とも外注していません。</p>
+  </div>
+</section>
+
+<section class="soft">
+  <div class="wrap">
+    <h2>体制</h2>
+    <dl class="bio">
+      <dt>人数</dt><dd>一人。外注しません。お話をうかがった人間が、そのまま作って、そのまま運用します。</dd>
+      <dt>初期費用</dt><dd>いま使われているものを活かします。新しいシステムの導入は前提にしていません。</dd>
+      <dt>情報の扱い</dt><dd>実データはお預かりしません。仮のデータで作り、動くところをご覧いただきます。</dd>
+    </dl>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <h2>無料相談（60分）</h2>
+    <p>「この作業、なんとかならないか」の一言からで構いません。<br>
+      いまどの作業を、どなたが、どのくらいの時間をかけてやっているか。そこからうかがいます。</p>
+    <div class="contact-list">
+      E-mail：<a href="mailto:dahande.sato@gmail.com?subject=%E3%80%90%E7%84%A1%E6%96%99%E7%9B%B8%E8%AB%87%E3%80%91">dahande.sato@gmail.com</a><br>
+      TEL：<a href="tel:07013268481">070-1326-8481</a>
+    </div>
+    <a class="btn" href="mailto:dahande.sato@gmail.com?subject=%E3%80%90%E7%84%A1%E6%96%99%E7%9B%B8%E8%AB%87%E3%80%91">メールで相談する</a>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">だはんで　佐藤 幸弘（さとう ゆきひろ）／ 東京都大田区<br>© 2026 だはんで</div>
+</footer>
+
+</body>
+</html>
